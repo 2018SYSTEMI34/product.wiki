@@ -5,3 +5,6 @@ react-native run-android
 
 npm i -S react-native-router-flux
 npm i -S react-native-vector-icons
+
+npm install rnpm -g
+rnpm link react-native-vector-icons
