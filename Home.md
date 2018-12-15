@@ -1,4 +1,7 @@
 # React Native 環境構築メモ  
+## React Nativeのインストール
+`npm install -g react-native-cli`
+
 ## プロジェクトの作成と実行環境の追加
 `react-native init dairy`  
 `react-native run-ios`  
